@@ -5,7 +5,7 @@ The focus here is on targeted exploitation, reduced-complexity heuristics, and r
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 | File | Description |
 |-----|-------------|
@@ -16,7 +16,7 @@ The focus here is on targeted exploitation, reduced-complexity heuristics, and r
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. **Install dependencies**  
    ```bash
